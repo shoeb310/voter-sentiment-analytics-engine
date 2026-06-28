@@ -1,0 +1,6 @@
+institution,question_code,valid_n,trust_pct
+Police,Q69,1681,66.69
+Courts,Q70,1662,75.15
+Government,Q71,1658,65.2
+Political Parties,Q72,1630,41.66
+Parliament,Q73,1550,74.52

@@ -1,0 +1,17 @@
+{
+  "original_authentic_rows": 29999,
+  "mixed_date_formats_injected": 4499,
+  "messy_zone_labels_injected": 1799,
+  "messy_urban_labels_injected": 1499,
+  "messy_party_labels_injected": 1499,
+  "nulls_or_refusals_zone_raw": 749,
+  "nulls_or_refusals_urban_raw": 749,
+  "nulls_or_refusals_party_raw": 749,
+  "nulls_or_refusals_QPOVa": 749,
+  "nulls_or_refusals_QPOVb": 749,
+  "nulls_or_refusals_Q10": 749,
+  "weight_outliers_injected": 120,
+  "age_code_outliers_injected": 90,
+  "duplicate_rows_injected": 599,
+  "final_messy_rows": 30598
+}

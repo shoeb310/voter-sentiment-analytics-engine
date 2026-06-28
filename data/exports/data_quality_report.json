@@ -1,0 +1,62 @@
+{
+  "rows_before": 30598,
+  "rows_after": 29999,
+  "duplicates_removed": 599,
+  "responses_rows": 239992,
+  "steps": [
+    {
+      "step": "Deduplication",
+      "metric": "Exact & near duplicate QRIDs removed",
+      "before": "30598",
+      "after": "29999"
+    },
+    {
+      "step": "Label Standardization",
+      "metric": "Zone labels normalized",
+      "before": "1909 messy",
+      "after": "6 canonical zones + Unknown"
+    },
+    {
+      "step": "Label Standardization",
+      "metric": "Urban/Rural labels normalized",
+      "before": "1463 messy",
+      "after": "Urban / Rural / Unknown"
+    },
+    {
+      "step": "Label Standardization",
+      "metric": "Party labels normalized",
+      "before": "14519 messy",
+      "after": "5 canonical party codes"
+    },
+    {
+      "step": "Date Parsing",
+      "metric": "Mixed date strings standardized to ISO",
+      "before": "29999 mixed",
+      "after": "0 unparseable"
+    },
+    {
+      "step": "Outlier Handling",
+      "metric": "Survey weights outside (0, 20] imputed to median",
+      "before": "120",
+      "after": "0 (median=0.683)"
+    },
+    {
+      "step": "Outlier Handling",
+      "metric": "Invalid/refused QAGErec codes (incl. -5, 152, 998, 999)",
+      "before": "118",
+      "after": "Set to Unknown/NULL"
+    },
+    {
+      "step": "Feature Engineering",
+      "metric": "Swing voter label derived (QPTYrec + BJP/INC favorability)",
+      "before": "Raw codes",
+      "after": "66.82% swing"
+    },
+    {
+      "step": "Normalization",
+      "metric": "Responses fact table rows created",
+      "before": "29999",
+      "after": "239,992 rows (8 questions)"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Core Data & ETL
+pandas>=2.2.0
+numpy>=1.26.0
+pyreadstat>=1.2.7
+
+# PostgreSQL Database
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.1
+
+# Statistics & Machine Learning
+scipy>=1.13.0
+statsmodels>=0.14.2
+scikit-learn>=1.4.2
+xgboost>=2.1.0
+joblib>=1.4.0
+
+# Visualization & Interactive Dashboard
+matplotlib>=3.9.0
+seaborn>=0.13.2
+plotly>=5.22.0
+streamlit>=1.36.0
+
+# Excel Reporting
+openpyxl>=3.1.5

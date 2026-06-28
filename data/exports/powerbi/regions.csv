@@ -1,0 +1,13 @@
+region_id,state_ut,zone,urban_rural_type,population_weight
+1,Central India (Zonal Council),Central,Rural,100
+2,Central India (Zonal Council),Central,Urban,100
+3,East India (Zonal Council),East,Rural,100
+4,East India (Zonal Council),East,Urban,100
+5,North India (Zonal Council),North,Rural,100
+6,North India (Zonal Council),North,Urban,100
+7,Northeast India (Zonal Council),Northeast,Rural,100
+8,Northeast India (Zonal Council),Northeast,Urban,100
+9,South India (Zonal Council),South,Rural,100
+10,South India (Zonal Council),South,Urban,100
+11,West India (Zonal Council),West,Rural,100
+12,West India (Zonal Council),West,Urban,100

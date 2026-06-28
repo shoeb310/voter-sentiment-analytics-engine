@@ -1,0 +1,9 @@
+question_id,question_code,category,question_text,scale_type
+1,Q_FAV_BJP,Politics,Favorability opinion of the Bharatiya Janata Party (BJP),Likert-4
+2,Q_FAV_INC,Politics,Favorability opinion of the Indian National Congress (INC),Likert-4
+3,Q_POV_FOOD,Economy,"Lacked money in past year to buy food family needed (1=No hardship, -1=Hardship)",Binary
+4,Q_POV_HEALTH,Healthcare,Lacked money in past year for medical and health care needed,Binary
+5,Q_POV_HOUSING,Infrastructure,Lacked money in past year to pay rent or housing costs,Binary
+6,Q_DEMOCRACY,Governance,Preference for democratic government vs. leader with a strong hand,Binary
+7,Q_RELIGION_IMP,Social,How important is religion in your life?,Likert-4
+8,Q_SOCIAL_MEDIA,Social,Uses social media apps such as Facebook or WhatsApp,Binary

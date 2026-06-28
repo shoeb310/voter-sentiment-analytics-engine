@@ -1,0 +1,42 @@
+feature,xgb_importance,logreg_coef,logreg_odds_ratio
+language_Hindi,0.12354,-0.4639,0.6288
+zone_West,0.10419,-0.5159,0.597
+zone_Northeast,0.04523,-0.4671,0.6268
+language_Non-Hindi Regional,0.04459,0.4712,1.6019
+zone_East,0.04023,0.3622,1.4365
+zone_South,0.03582,0.3201,1.3772
+"income_bracket_Rs. 10,001 and above",0.0328,-0.0178,0.9824
+zone_North,0.02892,0.1259,1.1341
+income_bracket_No Response,0.02884,-0.0167,0.9834
+Q_POV_FOOD,0.02874,-0.1039,0.9013
+age_group_18-25,0.02785,0.228,1.2561
+caste_category_ST,0.02718,0.052,1.0534
+Q_POV_HOUSING,0.02203,-0.0682,0.9341
+urban_rural_type_Urban,0.02165,0.0373,1.038
+education_level_No Response,0.019,1.1112,3.0379
+Q_RELIGION_IMP,0.01887,-0.03,0.9705
+caste_category_MBC,0.01802,-0.2563,0.7739
+urban_rural_type_Rural,0.01791,-0.03,0.9705
+zone_Central,0.01785,0.1822,1.1998
+"income_bracket_Rs. 10,000 and below",0.01774,0.0418,1.0427
+Q_POV_HEALTH,0.0172,-0.0104,0.9897
+education_level_Lower Secondary,0.01717,-0.1367,0.8722
+caste_category_SC,0.01692,0.2139,1.2385
+education_level_Primary,0.01674,-0.111,0.895
+education_level_No Formal Schooling,0.01648,-0.1869,0.8296
+Q_DEMOCRACY,0.0163,0.0574,1.0591
+caste_category_General,0.01536,0.1414,1.1519
+caste_category_OBC,0.01533,0.0646,1.0667
+education_level_College Graduate+,0.01404,-0.3625,0.6959
+Q_SOCIAL_MEDIA,0.01404,-0.0578,0.9438
+gender_Male,0.01345,-0.0124,0.9877
+age_group_26-34,0.01344,-0.117,0.8896
+age_group_45-59,0.01286,-0.1414,0.8682
+gender_Female,0.01256,0.0197,1.0199
+education_level_Upper Secondary,0.01237,-0.1969,0.8213
+age_group_35-44,0.01139,-0.0846,0.9189
+age_group_60+,0.01047,-0.1384,0.8708
+age_group_Unknown,0.01036,0.2606,1.2977
+caste_category_No Response,0.00896,0.0656,1.0678
+caste_category_No Caste System,0.00682,-0.2739,0.7604
+education_level_Post-Secondary Non-Tertiary,0.00674,-0.11,0.8958

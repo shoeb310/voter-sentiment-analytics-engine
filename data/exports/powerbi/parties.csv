@@ -1,0 +1,6 @@
+party_id,party_code,party_name,alliance
+1,BJP,Bharatiya Janata Party,NDA
+2,INC,Indian National Congress,INDIA
+3,OTHER,Other / Regional Party,Other
+4,UNDECIDED,Undecided / No Party,None
+5,NO_RESPONSE,Refused / No Response,None

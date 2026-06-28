@@ -1,0 +1,10 @@
+step,metric,before,after
+Deduplication,Exact & near duplicate QRIDs removed,30598,29999
+Label Standardization,Zone labels normalized,1909 messy,6 canonical zones + Unknown
+Label Standardization,Urban/Rural labels normalized,1463 messy,Urban / Rural / Unknown
+Label Standardization,Party labels normalized,14519 messy,5 canonical party codes
+Date Parsing,Mixed date strings standardized to ISO,29999 mixed,0 unparseable
+Outlier Handling,"Survey weights outside (0, 20] imputed to median",120,0 (median=0.683)
+Outlier Handling,"Invalid/refused QAGErec codes (incl. -5, 152, 998, 999)",118,Set to Unknown/NULL
+Feature Engineering,Swing voter label derived (QPTYrec + BJP/INC favorability),Raw codes,66.82% swing
+Normalization,Responses fact table rows created,29999,"239,992 rows (8 questions)"
